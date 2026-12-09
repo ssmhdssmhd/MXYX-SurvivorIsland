@@ -36,7 +36,8 @@ jobs:
           if [ -n "$URL" ]; then
             curl -L --retry 3 -o base.apk "$URL"
           else
-            gh release download base-160 --pattern base.apk --dir . --clobber
+            gh release download base-160 --pattern "*.apk" --dir . --clobber
+            [ -f base.apk ] || mv "$(ls -1 *.apk | head -1)" base.apk
           fi
 
       - name: Build and sign
@@ -46,5 +47,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: MXYX.SurvivorIsland.${{ github.run_number }}
-          path: build/*.apk
+          path: build/MXYX.SurvivorIsland.*.apk
           if-no-files-found: error
