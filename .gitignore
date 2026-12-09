@@ -1,0 +1,11 @@
+# 原版与构建产物
+base.apk
+build/
+work/
+decoded/
+apktool.jar
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
