@@ -1,5 +1,13 @@
 # 更新日志
 
+## v.0.0.2 · 202612100225
+
+- 应用名改为「幸存者岛屿MX」
+- 包名改为 `com.mxyx.survivorisland`（Manifest 全量替换 package、permission、authorities）
+- 沿用固定 MXYX 签名（与原版 `O=U3D Games` 不同）
+- 可与官方版本共存安装（包名不同、签名不同）
+- 说明：TapTap / Themis 等联网校验按官方包名与签名判定，本项目不做绕过或反检测处理
+
 ## v.0.0.1 · 202612100210
 
 - 完成原版 APK v160(160) 静态分析：包名、签名、SDK、Unity 版本、IL2CPP 结构

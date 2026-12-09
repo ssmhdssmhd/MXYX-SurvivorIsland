@@ -19,6 +19,7 @@
 | --- | --- |
 | 应用名称 | 幸存者岛屿 |
 | 包名 | `com.upublishing.survivorisland` |
+| 二创名称 / 包名 | 幸存者岛屿MX / `com.mxyx.survivorisland` |
 | 版本 | versionCode `160` / versionName `160` |
 | SDK | minSdk `22` / targetSdk `33` / compileSdk `33` |
 | 引擎 | Unity `2021.3.42f1c1`（IL2CPP，global-metadata v31，未加密） |
@@ -42,7 +43,7 @@
 - SDK 裁剪、权限精简、包名与签名替换
 - 已验证：apktool 2.9.3 重建成功，zipalign + apksigner 的 v1 / v2 / v3 签名全部通过
 
-注意：原包带 TapTap Themis 风控与联网校验，改动后可能出现登录、支付或校验异常，需自行验证。
+注意：原包带 TapTap Themis 风控与联网校验，改动后可能出现登录、支付或校验异常，需自行验证。改包名与签名后，应用在 TapTap / Themis 侧的身份与官方包不一致，被判定为非官方属于预期结果；本项目只做重打包，不包含任何绕过检测、反风控或校验规避实现。
 
 ## 三、构建方式
 
